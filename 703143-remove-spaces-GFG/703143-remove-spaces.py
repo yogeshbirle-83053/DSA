@@ -1,12 +1,12 @@
 class Solution:
     def removeSpaces(self, s):
         # code here
-        res = ''
+        res = []
         
         for i in range(len(s)):
             if s[i] != ' ':
-                res+=s[i]
-        return res
+                res.append(s[i])
+        return ''.join(res)
 
 # Synced seamlessly with LeetHub Pro
 # Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
